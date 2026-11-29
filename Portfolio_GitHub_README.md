@@ -1,201 +1,109 @@
-# Cybersecurity, GRC \& Data Specialist Portfolio
+# Cybersecurity, GRC & Data Specialist Portfolio
 
-**Entry-Level Cybersecurity \& GRC | Vulnerability Assessment |
-Security Monitoring | Data Quality**
+**Entry-Level Cybersecurity | Governance, Risk & Compliance | Vulnerability Assessment | Security Monitoring | Data Quality**
 
-Welcome to my portfolio. This repository brings together my hands-on
-cybersecurity labs, GRC-related learning, vulnerability assessment work,
-and transferable data and documentation skills. My goal is to help
-organisations understand security risks, strengthen controls, improve
-the quality of security information, and communicate findings clearly.
+Welcome to my professional portfolio. This repository showcases my practical cybersecurity labs, vulnerability assessment activities, Linux administration exercises, security monitoring experience, and GRC-related learning.
 
-
+My focus is on identifying security risks, assessing vulnerabilities, reviewing security controls, documenting findings, and communicating practical recommendations.
 
 ## Professional Profile
 
-I am building practical experience across cybersecurity, Governance,
-Risk and Compliance (GRC), vulnerability management, security
-monitoring, and data support. My lab activities include configuring
-Wazuh, monitoring a Windows endpoint, reviewing security configuration
-assessment results, and assessing intentionally vulnerable systems using
-Nessus and related tools.
+I am an aspiring Cybersecurity and GRC Analyst with practical training and hands-on laboratory experience in vulnerability assessment, security monitoring, Linux administration, security configuration assessment, and risk documentation.
 
-I also bring transferable skills in data entry, spreadsheet
-organisation, documentation, transcription, proofreading, editing, and
-administrative support. These skills support accurate evidence
-collection, vulnerability registers, risk registers, remediation
-tracking, and clear reporting.
+I also have transferable skills in data entry, spreadsheet management, documentation, transcription, proofreading, and administrative support. These skills contribute to accurate record-keeping, evidence management, reporting, and security documentation.
 
 ## Career Interests
 
-* Junior GRC Analyst
-* Cybersecurity Analyst / SOC Analyst Level 1
-* Vulnerability Management Analyst
-* Information Security Analyst
-* IT Risk and Compliance Analyst
-* Cybersecurity Intern
-* Data Specialist
+- Junior GRC Analyst
+- Cybersecurity Analyst
+- SOC Analyst Level 1
+- Vulnerability Management Analyst
+- Information Security Analyst
+- IT Risk and Compliance Analyst
+- Cybersecurity Intern
+- Data Specialist
 
-## Skills and Tools
+## Technical Skills and Tools
 
-### Cybersecurity and GRC
+**Cybersecurity and GRC**
+- Vulnerability assessment and analysis
+- Security monitoring fundamentals
+- Security Configuration Assessment (SCA)
+- CIS Benchmark review
+- Risk identification and remediation recommendations
+- Technical reporting and evidence documentation
+- NIST Cybersecurity Framework concepts
 
-* Vulnerability assessment and prioritization
-* Security monitoring fundamentals and alert review
-* Security Configuration Assessment (SCA)
-* CIS Benchmark review
-* Risk identification and remediation recommendations
-* Technical reporting and evidence documentation
-* NIST Cybersecurity Framework concepts
+**Tools and Environments**
+- Wazuh
+- Nessus
+- Nmap
+- SearchSploit
+- Metasploit
+- Kali Linux
+- Linux command line
+- Windows 11
+- Apache Tomcat lab environment
 
-### Tools and Environments
-
-* Wazuh 4.14.2
-* Nessus
-* Nmap
-* SearchSploit
-* Metasploit (controlled lab use)
-* Kali Linux and Linux command line
-* Windows 11 and PowerShell
-* Apache Tomcat lab environment
-
-### Data and Administration
-
-* Data entry and organization
-* Spreadsheet management and data quality checks
-* Documentation and reporting
-* Transcription, proofreading, and editing
-* Microsoft Office / Excel and Google Workspace
+**Data and Administration**
+- Data entry and organisation
+- Spreadsheet management
+- Data quality checks
+- Documentation and reporting
+- Transcription, proofreading and editing
+- Microsoft Office and Google Workspace
 
 ## Featured Projects
 
-### 1\. Wazuh Endpoint Monitoring and Security Assessment Lab
+### 1. Wazuh Endpoint Monitoring and Security Assessment
+Practical experience setting up Wazuh Manager and Dashboard, connecting a Windows endpoint, reviewing security alerts, monitoring events, and exploring file integrity monitoring and security configuration assessment.
 
-**Objective:** Practice centralized endpoint monitoring and review
-security findings in a home lab.
+**Skills demonstrated:** Endpoint monitoring, security event review, SCA, CIS Benchmark concepts, and technical documentation.
 
-**Activities** - Set up Wazuh Manager and Dashboard. - Connected a
-Windows 11 endpoint. - Reviewed alerts, events, log collection, and
-file-integrity monitoring views. - Explored Security Configuration
-Assessment (SCA), CIS-related checks, and vulnerability dashboard views.
+### 2. Nessus Vulnerability Assessment
+Conducted a vulnerability assessment of an intentionally vulnerable lab machine using Nessus.
 
-**Skills demonstrated:** Endpoint monitoring fundamentals, dashboard
-analysis, configuration assessment, evidence review, and technical
-documentation.
+Reviewed findings involving outdated software, weak authentication, insecure protocols, exposed services, and known vulnerabilities.
 
-**Evidence to add**: Wazuh dashboard and agent status screenshot -
-SCA/CIS results screenshot - Alerts/events screenshot - Vulnerability
-dashboard screenshot
+**Skills demonstrated:** Vulnerability identification, severity review, risk awareness, and remediation recommendations.
 
-**Note:** Any historical dashboard counts should be verified against the
-original screenshots before publication.
+### 3. Linux Security and System Administration
+Completed practical Linux command-line exercises covering file and directory management, text processing, system monitoring, networking, user and permission management, package management, and archive compression.
 
-### 2\. Nessus Vulnerability Assessment of an Intentionally Vulnerable Lab Host
+**Skills demonstrated:** Linux administration, command-line operations, file permissions, system management, and technical documentation.
 
-**Objective:** Identify vulnerabilities on an authorized training target
-and document practical remediation steps.
+### 4. Metasploit Penetration Testing
+Completed a controlled laboratory penetration-testing exercise using Kali Linux and Metasploit.
 
-**Activities** - Reviewed findings related to outdated software, legacy
-SSL protocols, weak authentication, exposed services, and known service
-vulnerabilities. - Considered potential impact and remediation
-options. - Practiced organizing findings into a report that explains the
-issue, risk, and recommended action.
+The project documents the practical activities, tools, observations, and learning outcomes from the exercise.
 
-**Tools:** Nessus, with supporting research or validation using Nmap,
-SearchSploit, and controlled lab tools where appropriate.
+**Skills demonstrated:** Penetration-testing fundamentals, Metasploit usage, security testing, and practical documentation.
 
-**Skills demonstrated:** Vulnerability assessment, risk prioritization,
-technical research, and remediation reporting.
+### 5. Apache Tomcat Vulnerability Investigation
+Investigated an Apache Tomcat installation and explored vulnerability-scanning results using Nessus.
 
-**Evidence to add** - Scan summary screenshot - Selected findings and
-severity screenshot - Remediation table
+The exercise reinforced the importance of checking software versions, validating scan results, and understanding scanner limitations.
 
-### 3\. Apache Tomcat Version and Vulnerability Scan Troubleshooting
+## Professional Strengths
 
-**Objective:** Investigate why a Nessus scan did not report
-vulnerabilities for an Apache Tomcat 8.5.50 lab installation that
-appeared outdated.
-
-**Activities** - Practiced checking application versions and verifying
-service/port availability. - Considered whether the target, scan policy,
-plugin status, service detection, and scan configuration could affect
-results. - Reviewed the importance of validating scanner results against
-reliable vendor information.
-
-**Key lesson:** A clean vulnerability scan is not, by itself, proof that
-a system is secure. Results should be validated and the limitations of
-the scan documented.
-
-**Evidence to add** - Installed Tomcat version screenshot - Service/port
-verification screenshot - Nessus scan configuration and results
-screenshot
-
-### 4\. CIS Benchmark / Security Configuration Assessment
-
-**Objective:** Review configuration checks and identify areas where a
-system may not meet recommended security settings.
-
-**Activities** - Reviewed Wazuh SCA/CIS-related results. - Considered
-the security implications of failed checks. - Developed a remediation
-workflow: review the check, assess operational impact, make authorized
-changes in the lab, rerun the assessment, and record before/after
-evidence.
-
-**Skills demonstrated:** Security controls review, compliance
-fundamentals, configuration assessment, and remediation tracking.
-
-**Evidence to add** - Failed checks screenshot - Selected recommendation
-screenshot - Reassessment results screenshot
-
-### 5\. Risk and Remediation Documentation Using NIST CSF Concepts
-
-**Objective:** Convert technical observations into clear and actionable
-risk documentation.
-
-**Example report fields** - Finding and affected asset - Evidence and
-date observed - Potential impact and likelihood - Risk rating and
-rationale - Recommended remediation - Responsible owner and target
-date - Validation method and status
-
-**Skills demonstrated:** Risk communication, documentation, remediation
-planning, and connecting technical findings to governance activities.
-
-### 6\. Data Quality and Administrative Support
-
-**Relevant activities and capabilities** - Data entry and spreadsheet
-organization - Data consistency and quality checks - Documentation and
-report preparation - Audio transcription, proofreading, and editing -
-Administrative and content support
-
-These transferable skills support accurate security evidence, asset
-records, vulnerability registers, risk registers, audit documentation,
-and remediation trackers.
-
-## Ongoing Learning
-
-Current learning and practice areas include: - Linux Essentials and
-shell fundamentals - Reading and editing text files; basic scripting
-concepts - Text-processing tools such as `sed`, `tr`, and `awk` - SOC
-fundamentals and security alert concepts - Cyber Threat Intelligence
-(CTI) and MITRE ATT\&CK concepts - OSINT concepts and safe, authorised
-lab-based vulnerability research
-
-## What I Am Building Next
-
-* A concise vulnerability assessment report with sanitized evidence
-* A risk register and remediation tracker
-* A before-and-after CIS/SCA assessment case study
-* A basic security alert triage case study
-* Data-quality examples using sample or synthetic data
+- Analytical thinking and attention to detail
+- Documentation and report writing
+- Risk awareness and problem-solving
+- Data organisation and accuracy
+- Continuous learning and professional development
 
 ## Professional Standards
 
-All scanning, testing, exploitation, and configuration changes should be
-performed only on systems I own or have explicit permission to assess.
-Lab results are described as training projects, not paid professional
-engagements. Sensitive information such as credentials, tokens, personal
-data, and unnecessary internal network details should not be published.
+All security testing and vulnerability assessments documented in this portfolio were conducted in controlled laboratory environments or on systems intended for authorised testing.
 
+The projects represent practical learning and training activities.
+
+## Contact
+
+- **Location:** Nigeria
+- **Email:** Add professional email address
+- **LinkedIn:** Add LinkedIn profile
+- **Career interests:** Entry-level cybersecurity, GRC, vulnerability management, and data-related opportunities.
 ## Contact
 
 * **Name:** Charity Ogale
